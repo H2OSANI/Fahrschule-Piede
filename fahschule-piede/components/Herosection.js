@@ -145,7 +145,7 @@ export default function Herosection() {
         <img
           className="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full mix-blend-overlay"
           src="/assets/Hero.jpg"
-          alt=""
+          alt="Verkehrsschilder in den Händen einer Person"
         />
       </div>
     </div>

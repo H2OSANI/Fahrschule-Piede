@@ -1,5 +1,4 @@
 import { Dialog, Disclosure, Transition } from "@headlessui/react"
-import Image from "next/image"
 import { ChevronUpIcon } from "@heroicons/react/outline"
 
 function Anhaenger() {
@@ -7,7 +6,7 @@ function Anhaenger() {
         <>
             <div className="flex justify-center w-full">
                 <div>
-                    <img src="/assets/Anhänger.svg" className="cursor-pointer w-20 h-16 object-contain self-center" />
+                    <img src="/assets/Anhänger.svg" alt="Anhänger" className="cursor-pointer w-20 h-16 object-contain self-center" />
                 </div>
             </div>
             <Dialog.Title

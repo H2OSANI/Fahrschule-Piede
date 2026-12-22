@@ -10,7 +10,7 @@ const Home = () => {
 
           <div className='flex flex-col justify-around mb-5 md:mb-0 md:flex-row w-full md:max-w-6xl'>
             <div className='md:w-1/2 bg-slate-600 rounded-t-xl md:rounded-t-none md:rounded-tl-xl object-cover'>
-              <Image src="/assets/L1.webp" layout='responsive' width="380px" height="280px" className='rounded-t-xl md:rounded-t-none md:rounded-tl-xl object-fit mix-blend-overlay' />
+              <Image src="/assets/L1.webp" alt="Fahrschüler mit Führerschein im Auto" width={380} height={280} priority className='rounded-t-xl md:rounded-t-none md:rounded-tl-xl object-fit mix-blend-overlay w-full h-auto' />
             </div>
             <div id='desc' className='md:w-1/2 bg-box-blue md:rounded-tr-xl flex items-center pt-8 px-6 flex-col'>
               <div className="mb-4">
@@ -43,12 +43,12 @@ const Home = () => {
               </p>
             </div>
             <div className='md:w-1/2 bg-slate-600 object-cover'>
-              <Image src="/assets/L2.webp" layout='responsive' width="380px" height="280px" className=' object-fit mix-blend-overlay' />
+              <Image src="/assets/L2.webp" alt="Fahrschülerin mit Lenkrad und Motivationsspruch" width={380} height={280} className=' object-fit mix-blend-overlay w-full h-auto' />
             </div>
           </div>
           <div className='flex flex-col justify-around mb-5 md:mb-0 md:flex-row w-full md:max-w-6xl'>
             <div className='md:w-1/2 bg-slate-600 md:rounded-bl-xl object-cover'>
-              <Image src="/assets/L3.webp" layout='responsive' width="380px" height="280px" className='md:rounded-bl-xl object-fit mix-blend-overlay' />
+              <Image src="/assets/L3.webp" alt="Fahrschule Piede Ausbildung" width={380} height={280} className='md:rounded-bl-xl object-fit mix-blend-overlay w-full h-auto' />
             </div>
             <div className='md:w-1/2 bg-box-blue flex items-center pt-8 px-6 flex-col rounded-b-xl md:rounded-b-none rounded-br-xl'>
               <div className="mb-4">
@@ -68,13 +68,7 @@ const Home = () => {
         <h2 className='hidden  pt-8 pb-8 text-red-600 text-4xl font-bold text-center'>Fahrschulen in Regen und Langdorf</h2>
         <h2 className='hidden pt-8 pb-8 text-red-600 text-4xl font-bold text-center'>Fahrschulen in Regen</h2>
         <div className='flex flex-col md:flex-row justiy-center w-full'>
-          <div className='hidden md:w-1/2 bg-slate-600 md:rounded-l-xl object-cover'>
-            <Image src="" layout='responsive' width="380px" height="280px" className='md:rounded-l-xl object-fit mix-blend-overlay' />
-          </div>
           <h2 className='hidden pt-8 pb-8 text-red-600 text-4xl font-bold text-center'>Fahrschulen in Langdorf</h2>
-          <div className='hidden md:w-1/2 bg-slate-600 md:rounded-r-xl'>
-            <Image src="" layout='responsive' width="380px" height="280px" className='md:rounded-r-xl object-fit mix-blend-overlay' />
-          </div>
         </div>
       </div>
     </>

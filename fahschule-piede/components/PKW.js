@@ -6,7 +6,7 @@ function PKW() {
         <>
             <div className="flex justify-center w-full">
                 <div>
-                    <img src="/assets/PKW.svg" className="cursor-pointer w-20 h-16 object-contain self-center" />
+                    <img src="/assets/PKW.svg" alt="PKW" className="cursor-pointer w-20 h-16 object-contain self-center" />
                 </div>
             </div>
             <Dialog.Title

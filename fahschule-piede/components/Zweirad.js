@@ -6,7 +6,7 @@ function Zweirad() {
         <>
             <div className="flex justify-center w-full">
                 <div>
-                    <img src="/assets/Motorrad.svg" className="cursor-pointer w-20 h-16 object-contain self-center" />
+                    <img src="/assets/Motorrad.svg" alt="Zweirad" className="cursor-pointer w-20 h-16 object-contain self-center" />
                 </div>
             </div>
             <Dialog.Title

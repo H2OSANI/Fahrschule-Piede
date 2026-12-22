@@ -18,7 +18,9 @@ function Klassen() {
 
     function closeModal() {
         setIsOpen(false)
-        
+    }
+
+    function resetDialogContent() {
         setPKW(false)
         setZweirad(false)
         setLKW(false)
@@ -37,7 +39,7 @@ function Klassen() {
                     openModal()
                     setPKW(true)
                     }}>
-                    <Image src="/assets/PKW.svg" width={48} height={30} className="cursor-pointer" />
+                    <Image src="/assets/PKW.svg" width={48} height={30} alt="PKW" className="cursor-pointer" />
                     <h2 className="text-gray-300 text-lg font-bold text-center mt-2 cursor-pointer">PKW {"→"}</h2>
                 </div>
 
@@ -45,7 +47,7 @@ function Klassen() {
                     openModal()
                     setZweirad(true)
                     }}>
-                    <Image src="/assets/Motorrad.svg" width={48} height={30} className="cursor-pointer" />
+                    <Image src="/assets/Motorrad.svg" width={48} height={30} alt="Zweirad" className="cursor-pointer" />
                     <h2 className="text-gray-300 text-lg font-bold text-center mt-2 cursor-pointer">Zweirad {"→"}</h2>
                 </div>
 
@@ -53,7 +55,7 @@ function Klassen() {
                     openModal()
                     setAnhaenger(true)
                     }}>
-                    <Image src="/assets/Anhänger.svg" width={48} height={30} className="cursor-pointer" />
+                    <Image src="/assets/Anhänger.svg" width={48} height={30} alt="Anhänger" className="cursor-pointer" />
                     <h2 className="text-gray-300 text-lg font-bold text-center mt-2 cursor-pointer">Anhänger {"→"}</h2>
                 </div>
 
@@ -61,7 +63,7 @@ function Klassen() {
                     openModal()
                     setLKW(true)
                     }}>
-                    <Image src="/assets/LKW.svg" width={48} height={30} className="cursor-pointer" />
+                    <Image src="/assets/LKW.svg" width={48} height={30} alt="LKW" className="cursor-pointer" />
                     <h2 className="text-gray-300 text-lg font-bold text-center mt-2 cursor-pointer">LKW {"→"}</h2>
                 </div>
 
@@ -69,19 +71,19 @@ function Klassen() {
                     openModal()
                     setTraktor(true)
                     }}>
-                    <Image src="/assets/Traktor.svg" width={48} height={30} className="cursor-pointer" />
+                    <Image src="/assets/Traktor.svg" width={48} height={30} alt="Traktor" className="cursor-pointer" />
                     <h2 className="text-gray-300 text-lg font-bold text-center mt-2 cursor-pointer">Traktor {"→"}</h2>
                 </div>
             </div>
 
-            <Transition appear show={isOpen} as={Fragment}>
-                <Dialog as="div" className="relative z-10" onClose={closeModal}>
+            <Transition appear show={isOpen} as={Fragment} afterLeave={resetDialogContent}>
+                <Dialog as="div" className="relative z-10" open={isOpen} onClose={closeModal}>
                     <Transition.Child
                         as={Fragment}
                         enter="ease-out duration-300"
                         enterFrom="opacity-0"
                         enterTo="opacity-100"
-                        leave="ease-in duration-0"
+                        leave="ease-in duration-200"
                         leaveFrom="opacity-100"
                         leaveTo="opacity-0"
                     >
@@ -95,9 +97,9 @@ function Klassen() {
                                 enter="ease-out duration-300"
                                 enterFrom="opacity-0 scale-95"
                                 enterTo="opacity-100 scale-100"
-                                leave="ease-in duration-100"
+                                leave="ease-in duration-200"
                                 leaveFrom="opacity-100 scale-100"
-                                leaveTo="opacity-0 scale-0"
+                                leaveTo="opacity-0 scale-95"
                             >
                                 <Dialog.Panel className="w-full max-w-2xl min-h-auto transform overflow-hidden rounded-2xl p-4 bg-box-blue text-center align-middle shadow-xl transition-all">
                                     <div className='text-white text-end text-3xl cursor-pointer hover:text-red-600' onClick={closeModal}>{"×"}</div>

@@ -7,7 +7,7 @@ function Traktor() {
         <>
             <div className="flex justify-center w-full">
                 <div>
-                    <img src="/assets/Traktor.svg" className="cursor-pointer w-20 h-16 object-contain self-center" />
+                    <img src="/assets/Traktor.svg" alt="Traktor" className="cursor-pointer w-20 h-16 object-contain self-center" />
                 </div>
             </div>
             <Dialog.Title

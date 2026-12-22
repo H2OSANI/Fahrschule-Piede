@@ -43,7 +43,7 @@ function öffnungszeiten({ data }) {
                                 </p>
                             </div>
                             {data.oeffnungszeiten.standort[0].unterrichtszeiten.map((item) => (
-                                <div className="flex space-x-4" key={item.id}>
+                                <div className="flex space-x-4" key={item.tag}>
                                     <div>
                                         {isNow === item.tag ?
                                             <p className="font-bold">{item.tag}:</p>
@@ -78,7 +78,7 @@ function öffnungszeiten({ data }) {
                                 </p>
                             </div>
                             {data.oeffnungszeiten.standort[1].unterrichtszeiten.map((item) => (
-                                <div className="flex space-x-4" key={item.id}>
+                                <div className="flex space-x-4" key={item.tag}>
                                     <div>
                                         {isNow === item.tag ?
                                             <p className="font-bold">{item.tag}:</p>

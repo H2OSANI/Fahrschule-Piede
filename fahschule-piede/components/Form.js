@@ -216,6 +216,8 @@ function Form() {
                 <div className="">
                     <label htmlFor="Klasse" className="block text-lg font-medium text-gray-100">Führerscheinklasse Anmeldung</label>
                     <Select
+                        instanceId="anmeldung-klasse"
+                        inputId="Klasse"
                         isMulti={true}
                         className="basic-multi-select"
                         classNamePrefix="select"
@@ -229,6 +231,8 @@ function Form() {
                 <div>
                     <label htmlFor="Vorbesitz" className="block text-lg font-medium text-gray-100">Führerschein Vorbesitz</label>
                     <Select
+                        instanceId="anmeldung-vorbesitz"
+                        inputId="Vorbesitz"
                         isMulti
                         className="basic-multi-select"
                         classNamePrefix="select"
